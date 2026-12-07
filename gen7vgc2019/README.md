@@ -1,7 +1,0 @@
-# [Gen 7] VGC 2019
-
-| Date | Team | Source | Valid | Rating |
-| :---: | :---: | :--- | :---: | :---: |
-| 2019-01-05 | [![Amoonguss](https://www.smogon.com/forums/media/minisprites/amoonguss.png)![Dialga](https://www.smogon.com/forums/media/minisprites/dialga.png)![Latios](https://www.smogon.com/forums/media/minisprites/latios.png)![Palkia](https://www.smogon.com/forums/media/minisprites/palkia.png)![Sableye](https://www.smogon.com/forums/media/minisprites/sableye.png)![Thundurus-Therian](https://www.smogon.com/forums/media/minisprites/thundurus-therian.png)](f0873e36b24d) | [r/Stunfisk](https://www.reddit.com/r/stunfisk/comments/acrhlz/zstatus_moves_to_watch_for_in_the_moon_series/) | ✗ |  |
-
-*Last fetched: 2026-11-19*
