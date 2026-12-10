@@ -2,6 +2,7 @@
 
 | Format | Valid | Total |
 | :--- | :---: | :---: |
+| [[Gen 9 Champions] VGC 2026 Reg M-D](gen9championsvgc2026regmd/) | 168 | 168 |
 | [[Gen 9 Champions] VGC 2026 Reg M-C](gen9championsvgc2026regmc/) | 767 | 767 |
 | [[Gen 9] OU](gen9ou/) | 454 | 660 |
 | [[Gen 8] OU](gen8ou/) | 505 | 521 |
