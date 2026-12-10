@@ -91,4 +91,4 @@
 | 2017-07-22 | [![Alakazam](https://www.smogon.com/forums/media/minisprites/alakazam.png)![Chansey](https://www.smogon.com/forums/media/minisprites/chansey.png)![Exeggutor](https://www.smogon.com/forums/media/minisprites/exeggutor.png)![Snorlax](https://www.smogon.com/forums/media/minisprites/snorlax.png)![Tauros](https://www.smogon.com/forums/media/minisprites/tauros.png)![Zapdos](https://www.smogon.com/forums/media/minisprites/zapdos.png)](260a0a9f0480) | [RMT Archive](https://www.smogon.com/forums/threads/i-came-i-saw-i-conquered.3610139/) | ✓ |  |
 | 2016-03-26 | [![Jynx](https://www.smogon.com/forums/media/minisprites/jynx.png)![Chansey](https://www.smogon.com/forums/media/minisprites/chansey.png)![Exeggutor](https://www.smogon.com/forums/media/minisprites/exeggutor.png)![Slowbro](https://www.smogon.com/forums/media/minisprites/slowbro.png)![Snorlax](https://www.smogon.com/forums/media/minisprites/snorlax.png)![Tauros](https://www.smogon.com/forums/media/minisprites/tauros.png)](b386bd1365e4) | [RMT Archive](https://www.smogon.com/forums/threads/memento-cpg.3568282/) | ✓ |  |
 
-*Last fetched: 2026-12-07*
+*Last fetched: 2026-12-10*
