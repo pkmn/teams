@@ -2,6 +2,8 @@
 
 | Date | Team | Source | Valid | Rating |
 | :---: | :---: | :--- | :---: | :---: |
+| 2026-12-15 | [![Empoleon](https://www.smogon.com/forums/media/minisprites/empoleon.png)![Froslass](https://www.smogon.com/forums/media/minisprites/froslass.png)![Torterra](https://www.smogon.com/forums/media/minisprites/torterra.png)](b1fc0feadf96) | [Tournament Team Dump](https://www.smogon.com/forums/threads/2026-secret-santa-read-the-op-before-signing-up.3792131/) | ✓ |  |
+| 2026-12-15 | [![Froslass](https://www.smogon.com/forums/media/minisprites/froslass.png)![Suicune](https://www.smogon.com/forums/media/minisprites/suicune.png)![Torterra](https://www.smogon.com/forums/media/minisprites/torterra.png)](da0ba0e58d33) | [Tournament Team Dump](https://www.smogon.com/forums/threads/2026-secret-santa-read-the-op-before-signing-up.3792131/) | ✓ |  |
 | 2026-10-30 | [![Metagross](https://www.smogon.com/forums/media/minisprites/metagross.png)![Armaldo](https://www.smogon.com/forums/media/minisprites/armaldo.png)![Suicune](https://www.smogon.com/forums/media/minisprites/suicune.png)](175914f8c166) | [crob.at](https://crob.at/a21qUTOQ) | ✓ |  |
 | 2026-10-30 | [![Celebi](https://www.smogon.com/forums/media/minisprites/celebi.png)![Swampert](https://www.smogon.com/forums/media/minisprites/swampert.png)![Zapdos](https://www.smogon.com/forums/media/minisprites/zapdos.png)](5d09089d222b) | [crob.at](https://crob.at/qjdhlgbm) | ✓ |  |
 | 2026-10-30 | [![Cresselia](https://www.smogon.com/forums/media/minisprites/cresselia.png)![Tyranitar](https://www.smogon.com/forums/media/minisprites/tyranitar.png)![Zapdos](https://www.smogon.com/forums/media/minisprites/zapdos.png)](842823cbe1a5) | [crob.at](https://crob.at/xPcuLmba) | ✓ |  |
@@ -11,4 +13,4 @@
 | 2026-10-30 | [![Tyranitar](https://www.smogon.com/forums/media/minisprites/tyranitar.png)![Heracross](https://www.smogon.com/forums/media/minisprites/heracross.png)![Suicune](https://www.smogon.com/forums/media/minisprites/suicune.png)](bf34c6922245) | [crob.at](https://crob.at/rF8_dR-m) | ✓ |  |
 | 2026-10-30 | [![Cresselia](https://www.smogon.com/forums/media/minisprites/cresselia.png)![Hariyama](https://www.smogon.com/forums/media/minisprites/hariyama.png)![Zapdos](https://www.smogon.com/forums/media/minisprites/zapdos.png)](ced0e1bf008a) | [crob.at](https://crob.at/qDAdqRlY) | ✓ |  |
 
-*Last fetched: 2026-12-07*
+*Last fetched: 2026-12-17*
